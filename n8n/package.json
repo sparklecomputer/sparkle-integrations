@@ -27,7 +27,7 @@
 		"dev": "n8n-node dev",
 		"lint": "n8n-node lint",
 		"lint:fix": "n8n-node lint --fix",
-		"type-check": "tsc --noEmit && tsc -p test",
+		"type-check": "tsc --noEmit && n8n-node build && tsc -p test",
 		"test": "n8n-node build && node --test test/*.test.mts"
 	},
 	"files": [

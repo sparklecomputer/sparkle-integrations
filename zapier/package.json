@@ -15,7 +15,7 @@
   "scripts": {
     "build": "tsc",
     "_zapier-build": "tsc",
-    "type-check": "tsc --noEmit && tsc -p test",
+    "type-check": "tsc && tsc -p test",
     "test": "tsc && node --test test/*.test.ts"
   },
   "dependencies": {
