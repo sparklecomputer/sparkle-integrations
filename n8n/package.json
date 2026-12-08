@@ -1,0 +1,58 @@
+{
+	"name": "@sparklecomputer/n8n-nodes-sparkle",
+	"version": "0.1.0",
+	"description": "Start n8n workflows when Sparkle detects a moment in a call, such as a decision or a request",
+	"license": "MIT",
+	"homepage": "https://docs.sparkle.ai",
+	"keywords": [
+		"n8n-community-node-package",
+		"sparkle",
+		"calls",
+		"conversations",
+		"meetings"
+	],
+	"author": {
+		"name": "Sparkle",
+		"email": "support@sparkle.ai"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/sparklecomputer/sparkle-integrations.git",
+		"directory": "n8n"
+	},
+	"bugs": "https://github.com/sparklecomputer/sparkle-integrations/issues",
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"type-check": "tsc --noEmit && tsc -p test",
+		"test": "n8n-node build && node --test test/*.test.mts"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/SparkleApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Sparkle/SparkleTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.4.4",
+		"@types/node": "^24.0.0",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"private": true
+}

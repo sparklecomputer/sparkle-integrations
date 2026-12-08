@@ -1,0 +1,28 @@
+{
+  "name": "sparkle-zapier",
+  "version": "1.0.0",
+  "description": "Sparkle is a service that detects moments in live calls, such as decisions and requests, and sends them to your other tools.",
+  "homepage": "https://www.sparkle.ai",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sparklecomputer/sparkle-integrations.git",
+    "directory": "zapier"
+  },
+  "type": "module",
+  "exports": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "_zapier-build": "tsc",
+    "type-check": "tsc --noEmit && tsc -p test",
+    "test": "tsc && node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "zapier-platform-core": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "5.9.3"
+  }
+}
